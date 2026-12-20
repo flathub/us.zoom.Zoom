@@ -2,9 +2,11 @@
 <component type="desktop-application">
   <id>us.zoom.Zoom</id>
   <name>Zoom</name>
+  <name xml:lang="uz">Zoom</name>
   <project_license>LicenseRef-proprietary</project_license>
-  <developer id="us.zoom"><name>zoom.us</name></developer>
+  <developer id="us.zoom"><name>zoom.us</name><name xml:lang="uz">zoom.us</name></developer>
   <summary>Video Conferencing, Web Conferencing, Webinars, Screen Sharing</summary>
+  <summary xml:lang="uz">Video konferensiyalar, veb-konferensiyalar, vebinarlar, ekranni ulaşiş</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <url type="homepage">https://zoom.us</url>
   <launchable type="desktop-id">us.zoom.Zoom.desktop</launchable>
@@ -12,12 +14,18 @@
   <replaces><id>us.zoom.Zoom.desktop</id></replaces>
   <description>
     <p>Award winning Zoom brings video conferencing, online meetings, and group messaging into one easy-to-use application.</p>
+    <p xml:lang="uz">Köplab mukofotlarga sazovor bölgan Zoom ilovasi videokonferensiyalar, onlayn uçraşuvlar va guruh çatlarini bitta sodda va qulay ilovada birlaştiradi.</p>
     <ul>
       <li>One consistent enterprise experience for all use cases</li>
+      <li xml:lang="uz">Har qanday vazifa uçun yagona va barqaror biznes-muhit</li>
       <li>Engineered and optimized to work reliably</li>
+      <li xml:lang="uz">Uzilişlarsiz, işonçli işlaşga moslaştirilgan</li>
       <li>Up to 500 video participants and 10,000 viewers</li>
+      <li xml:lang="uz">500 nafargaça video iştirokçi va 10 000 nafargaça tomoşabin</li>
       <li>Easy-to-use, buy and scale</li>
+      <li xml:lang="uz">Işlatiş, sotib oliş va kengaytiriş juda qulay</li>
       <li>Most affordable, straightforward pricing</li>
+      <li xml:lang="uz">Eng hamyonbop va şaffof narxlar</li>
     </ul>
   </description>
   <screenshots>
