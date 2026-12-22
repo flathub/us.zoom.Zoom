@@ -148,9 +148,9 @@
                     "only-arches": [
                         "x86_64"
                     ],
-                    "url": "https://cdn.zoom.us/prod/7.2.5.6661/zoom_x86_64.tar.xz",
-                    "sha256": "257ba8c65a92b12fd82a90a73da7859e48c3365ef71f74abb84361f087525f30",
-                    "size": 304603312,
+                    "url": "https://cdn.zoom.us/prod/7.3.0.7663/zoom_x86_64.tar.xz",
+                    "sha256": "00f7f0ee768f5e414f013f0c677f34b0004062be90ca7bf155861c666cbf3a6c",
+                    "size": 306807920,
                     "x-checker-data": {
                         "type": "rotating-url",
                         "url": "https://zoom.us/client/latest/zoom_x86_64.tar.xz",
